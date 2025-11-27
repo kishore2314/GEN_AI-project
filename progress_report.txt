@@ -1,0 +1,33 @@
+======================================================================
+STUDENT LEARNING PROGRESS REPORT
+======================================================================
+Generated: 2025-10-07 05:41:08
+Student Profile: AVERAGE
+
+OVERVIEW
+----------------------------------------------------------------------
+Total Episodes: 5
+Total Learning Steps: 25
+
+SKILL DEVELOPMENT
+----------------------------------------------------------------------
+Initial Skill Level: 0.508
+Final Skill Level: 0.739
+Skill Improvement: +0.230 (+45.3%)
+
+ENGAGEMENT & MOTIVATION
+----------------------------------------------------------------------
+Average Engagement: 0.715
+Average Confusion: 0.003
+Success Rate: 56.0%
+
+LEARNING OUTCOMES
+----------------------------------------------------------------------
+Average Reward per Episode: 4.03
+
+RECOMMENDATIONS
+----------------------------------------------------------------------
+• Continue with current difficulty progression
+• Introduce more challenging problems gradually
+
+======================================================================
